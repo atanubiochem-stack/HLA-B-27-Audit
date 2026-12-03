@@ -1,0 +1,29 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Reproduced local artifacts
+outputs/
+
+# Environments & IDE
+.venv/
+venv/
+.vscode/
+.idea/
+
+# OS & temporary Office files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*.docx
+~$*.xlsx
+
+# Strict patient-privacy safeguard: never commit raw LIS exports or clinical images
+*.xls
+!data/*.csv
+!data/*.xlsx
+*.pcrd
+*.pltd
+*.prcl

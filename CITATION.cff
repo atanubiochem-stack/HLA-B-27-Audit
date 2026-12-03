@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use these de-identified datasets or analysis scripts, please cite the article below."
+title: "When more testing finds less: diagnostic yield erosion and C-reactive protein risk stratification in HLA-B27 testing"
+type: software
+authors:
+  - family-names: Mukherjee
+    given-names: Sumit
+    affiliation: Department of Biochemistry, All India Institute of Medical Sciences (AIIMS), Kalyani, India
+  - family-names: Mondal
+    given-names: Suvajit
+    affiliation: Department of Biochemistry, All India Institute of Medical Sciences (AIIMS), Kalyani, India
+  - family-names: Mazumder
+    given-names: Sujaya
+    affiliation: Department of Pathology, All India Institute of Medical Sciences (AIIMS), Kalyani, India
+  - family-names: Sahoo
+    given-names: Sibasish
+    affiliation: Department of Biochemistry, All India Institute of Medical Sciences (AIIMS), Kalyani, India
+  - family-names: Hadem
+    given-names: Ibanylla K. H.
+    affiliation: Department of Biochemistry, All India Institute of Medical Sciences (AIIMS), Kalyani, India
+  - family-names: Goswami
+    given-names: Kalyan
+    affiliation: Department of Biochemistry, All India Institute of Medical Sciences (AIIMS), Kalyani, India
+  - family-names: Dutta
+    given-names: Atanu Kumar
+    orcid: https://orcid.org/0000-0002-8413-3454
+    email: atanu.biochem@aiimskalyani.edu.in
+    affiliation: Department of Biochemistry, All India Institute of Medical Sciences (AIIMS), Kalyani, India
+keywords:
+  - axial spondyloarthritis
+  - C-reactive protein
+  - diagnostic stewardship
+  - erythrocyte sedimentation rate
+  - HLA-B27
+  - temporal validation
+license: MIT
+date-released: 2026-12-03
